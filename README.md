@@ -222,3 +222,8 @@ Compile code-to-tree:
     # Remember the binary's location
     pwd
     # Assume the output is: /path/to/code-to-tree
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/micl2e2-code-to-tree).
+
